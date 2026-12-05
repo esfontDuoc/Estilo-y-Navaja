@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane styleClass="fondo" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26">
+    <top>
+        <VBox spacing="5" styleClass="encabezado">
+            <padding><Insets bottom="24" left="28" right="28" top="24" /></padding>
+            <Label styleClass="titulo" text="ESTILO &amp; NAVAJA" />
+            <Label styleClass="subtitulo" text="Sistema de administración de barbería" />
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="18">
+            <padding><Insets bottom="28" left="28" right="28" top="28" /></padding>
+            <Label styleClass="seccion" text="Bienvenido" />
+            <Label text="Este es el inicio del proyecto. Aquí se organizarán los módulos de clientes, barberos, servicios y citas." wrapText="true" />
+            <GridPane hgap="14" vgap="14">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="50" />
+                    <ColumnConstraints percentWidth="50" />
+                </columnConstraints>
+                <children>
+                    <VBox spacing="8" styleClass="tarjeta">
+                        <Label styleClass="tarjetaTitulo" text="CLIENTES" />
+                        <Label text="Registro de personas que visitan la barbería." wrapText="true" />
+                    </VBox>
+                    <VBox spacing="8" styleClass="tarjeta" GridPane.columnIndex="1">
+                        <Label styleClass="tarjetaTitulo" text="BARBEROS" />
+                        <Label text="Información del personal y especialidades." wrapText="true" />
+                    </VBox>
+                    <VBox spacing="8" styleClass="tarjeta" GridPane.rowIndex="1">
+                        <Label styleClass="tarjetaTitulo" text="SERVICIOS" />
+                        <Label text="Cortes, barba y otros servicios con su precio." wrapText="true" />
+                    </VBox>
+                    <VBox spacing="8" styleClass="tarjeta" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                        <Label styleClass="tarjetaTitulo" text="CITAS" />
+                        <Label text="Relación entre cliente, barbero, servicio y fecha." wrapText="true" />
+                    </VBox>
+                </children>
+            <rowConstraints>
+               <RowConstraints />
+               <RowConstraints />
+            </rowConstraints>
+            </GridPane>
+        </VBox>
+    </center>
+</BorderPane>

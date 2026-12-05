@@ -1,8 +1,8 @@
-module org.example.barberia {
+module cl.estiloynavaja {
     requires javafx.controls;
     requires javafx.fxml;
 
-
-    opens org.example.barberia to javafx.fxml;
-    exports org.example.barberia;
+    exports cl.estiloynavaja;
+    exports cl.estiloynavaja.modelo;
+    opens cl.estiloynavaja to javafx.fxml;
 }
