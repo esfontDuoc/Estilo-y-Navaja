@@ -5,6 +5,6 @@
 <VBox xmlns:fx="http://javafx.com/fxml/1" spacing="14" styleClass="fondo">
     <padding><Insets top="28" right="28" bottom="28" left="28"/></padding>
     <Label text="Registro de clientes" styleClass="titulo"/>
-    <Label text="Aquí se agregarán los datos de nombre y teléfono de cada cliente." wrapText="true"/>
-    <Label text="Vista inicial de diseño. Los botones y la conexión con datos se trabajarán en los siguientes días." styleClass="nota" wrapText="true"/>
+    <Label text="La gestión de clientes se realiza en la pestaña Clientes de la ventana principal." wrapText="true"/>
+    <Label text="Vista de apoyo para revisar el diseño en Scene Builder." styleClass="nota" wrapText="true"/>
 </VBox>

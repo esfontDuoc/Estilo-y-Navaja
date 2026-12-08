@@ -4,7 +4,7 @@
 <?import javafx.scene.layout.*?>
 <VBox xmlns:fx="http://javafx.com/fxml/1" spacing="14" styleClass="fondo">
     <padding><Insets top="28" right="28" bottom="28" left="28"/></padding>
-    <Label text="Catálogo de servicios" styleClass="titulo"/>
-    <Label text="Aquí se mostrarán los servicios, sus precios y duración." wrapText="true"/>
-    <Label text="Vista inicial de diseño. Los botones y la conexión con datos se trabajarán en los siguientes días." styleClass="nota" wrapText="true"/>
+    <Label text="Catalogo de servicios" styleClass="titulo"/>
+    <Label text="La gestión de servicios se realiza en la pestaña Servicios de la ventana principal." wrapText="true"/>
+    <Label text="Vista de apoyo para revisar el diseño en Scene Builder." styleClass="nota" wrapText="true"/>
 </VBox>

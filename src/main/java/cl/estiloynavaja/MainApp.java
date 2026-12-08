@@ -10,7 +10,7 @@ public class MainApp extends Application {
     public void start(Stage escenario) throws Exception {
         FXMLLoader cargador = new FXMLLoader(
                 getClass().getResource("/cl/estiloynavaja/vistas/dashboard.fxml"));
-        Scene escena = new Scene(cargador.load(), 900, 600);
+        Scene escena = new Scene(cargador.load(), 1100, 650);
         escena.getStylesheets().add(
                 getClass().getResource("/cl/estiloynavaja/estilos/estilo.css").toExternalForm());
         escenario.setTitle("Estilo & Navaja");

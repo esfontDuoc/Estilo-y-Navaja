@@ -1,16 +1,40 @@
-# Estilo & Navaja — avance del 1 al 5 de diciembre
+# Estilo & Navaja
 
-Proyecto Java 17 + Maven + JavaFX. Esta etapa incluye estructura, modelo POO, validaciones,
-colecciones y primeras vistas FXML.
+Proyecto sencillo de Java 17, JavaFX, Maven y MySQL.
+
+## Antes de ejecutar
+
+1. Instalar JDK 17 o superior.
+2. Instalar MySQL Server y abrir MySQL Workbench.
+3. Abrir el archivo `database/estilo_navaja.sql` y ejecutarlo.
+4. Abrir `src/main/java/cl/estiloynavaja/datos/Conexion.java`.
+5. Revisar el usuario y la clave de MySQL. Por defecto está `root` y clave vacía.
+6. Abrir la carpeta del proyecto desde IntelliJ IDEA como proyecto Maven.
 
 ## Ejecutar
-1. Abrir esta carpeta en IntelliJ IDEA como proyecto Maven.
-2. Configurar JDK 17 o superior.
-3. Esperar la descarga de dependencias.
-4. Ejecutar `mvn clean javafx:run`.
 
-## Importante
-**Esta versión NO incluye MySQL, JDBC, DAO, Repository ni CRUD.**
-La base de datos MySQL se incorpora en el día 8 según el calendario. Las citas se mantienen
-temporalmente en un ArrayList durante esta primera etapa. Las vistas de módulos son prototipos FXML;
-su navegación y botones se implementarán desde el día 6.
+En la terminal, dentro de la carpeta que contiene `pom.xml`:
+
+```bash
+mvn clean javafx:run
+```
+
+Maven descargará JavaFX y el conector de MySQL la primera vez.
+
+## Uso básico
+
+- Clientes: guardar, seleccionar, modificar y eliminar.
+- Barberos: guardar, seleccionar, modificar y eliminar.
+- Servicios: guardar, seleccionar, modificar y eliminar.
+- Horarios y citas: ingresar los ID de cliente, barbero y servicio, fecha `AAAA-MM-DD`, hora `HH:MM` y estado.
+
+Para registrar una cita primero deben existir el cliente, el barbero y el servicio. Un barbero no puede tener dos citas en la misma fecha y hora.
+
+## Archivos importantes
+
+- `database/estilo_navaja.sql`: crea la base de datos y sus tablas.
+- `datos/Conexion.java`: conexión a MySQL.
+- `controlador/ControladorPrincipal.java`: ventanas, tablas y botones.
+- `modelo/`: clases de Persona, Cliente, Barbero, Servicio y Cita.
+
+Las pantallas FXML se mantienen dentro de `src/main/resources` y el dashboard es la vista que carga la aplicación.
